@@ -88,6 +88,12 @@ pub const CORE: &[(&str, &str, &str)] = &[
     ("normal", "<Space>th", "https-toggle"),
     ("normal", "<Space>tc", "config-cycle tabs.collapsed true false"),
     ("normal", "<Space>po", "password-fill --otp"),
+    // split view: two tabs side by side (or stacked) in one tab
+    ("normal", "<Space>sv", "split"),
+    ("normal", "<Space>ss", "split -s"),
+    ("normal", "<Space>sx", "unsplit"),
+    ("normal", "<Space>so", "split-focus"),
+    ("normal", "<Space>sr", "split-swap"),
     // modes and the rest
     ("normal", "i", "mode-enter insert"),
     ("normal", "<Ctrl-v>", "mode-enter passthrough"),
