@@ -86,6 +86,7 @@ pub const CORE: &[(&str, &str, &str)] = &[
     // site toggles
     ("normal", "<Space>td", "dark-toggle"),
     ("normal", "<Space>th", "https-toggle"),
+    ("normal", "<Space>tc", "config-cycle tabs.collapsed true false"),
     ("normal", "<Space>po", "password-fill --otp"),
     // modes and the rest
     ("normal", "i", "mode-enter insert"),

@@ -65,6 +65,7 @@ pub const SETTINGS: &[(&str, &str, bool, &str, &[&str])] = &[
     ("tabs.freeze_after", "int", false, "5", &[]),
     ("tabs.title.format_pinned", "str", true, "\"{audio}{index}\"", &[]),
     ("tabs.width", "perc", false, "\"15%\"", &[]),
+    ("tabs.collapsed", "bool", false, "false", &[]),
     ("tabs.min_width", "int", false, "-1", &[]),
     ("tabs.max_width", "int", false, "-1", &[]),
     ("tabs.indicator.width", "int", false, "3", &[]),
